@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Savvy Desktop</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #050505;
+            color: #e6e4df;
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px 24px;
+        }
+        main {
+            max-width: 720px;
+            width: 100%;
+            background: #0d0d0d;
+            border: 1px solid #232220;
+            border-radius: 8px;
+            padding: 36px 34px;
+            height: fit-content;
+        }
+        h1 {
+            margin: 0 0 6px;
+            font-family: Georgia, serif;
+            font-weight: normal;
+            letter-spacing: 2px;
+            font-variant: small-caps;
+            color: #c5a059;
+        }
+        h2 {
+            margin: 26px 0 8px;
+            font-family: Georgia, serif;
+            font-weight: normal;
+            font-size: 1.05rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #ffffff;
+            border-left: 3px solid #c5a059;
+            padding-left: 10px;
+        }
+        p, li {
+            line-height: 1.6;
+            color: #b7b3aa;
+            font-size: 0.94rem;
+        }
+        .meta {
+            color: #625f59;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        a {
+            color: #c5a059;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Privacy Policy</h1>
+        <div class="meta">Savvy Desktop &middot; Last updated December 26, 2026</div>
+
+        <p>
+            Savvy Desktop is a personal, local-only Windows desktop application used exclusively
+            by its owner to display a personal dashboard and read-only Google Calendar events.
+        </p>
+
+        <h2>Data Accessed</h2>
+        <p>
+            When authorized by the user, Savvy Desktop requests read-only access to Google Calendar
+            (<code>https://www.googleapis.com/auth/calendar.readonly</code>) solely to retrieve the
+            user's calendar list and event details (titles, dates/times, and locations).
+        </p>
+
+        <h2>How Data Is Used</h2>
+        <ul>
+            <li>Calendar data is rendered locally on the user's personal Windows desktop.</li>
+            <li>Savvy Desktop does not modify, create, or delete any Google Calendar data.</li>
+            <li>Data is never transmitted to any third-party server, advertiser, or analytics service.</li>
+        </ul>
+
+        <h2>Storage &amp; Security</h2>
+        <p>
+            OAuth tokens are stored locally on the user's computer encrypted using Windows Data
+            Protection API (DPAPI), tied strictly to the local Windows user account. Cached calendar
+            events remain strictly on the local machine. Users may revoke access at any time from
+            their <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>
+            page or by disconnecting from the application tray menu.
+        </p>
+
+        <h2>Google API Limited Use</h2>
+        <p>
+            Savvy Desktop's use and transfer to any other app of information received from Google APIs
+            will adhere to the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+            including the Limited Use requirements.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+            Questions regarding this private application may be directed to the repository owner via
+            <a href="https://github.com/retromonk-mods">github.com/retromonk-mods</a>.
+        </p>
+
+        <p style="margin-top: 26px;"><a href="index.html">&larr; Back to Savvy Desktop</a></p>
+    </main>
+</body>
+</html>
